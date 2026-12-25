@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/packages", "destination": "/packages.html" },
+    { "source": "/ceremonies", "destination": "/ceremonies.html" },
+    { "source": "/events", "destination": "/events.html" },
+    { "source": "/venues", "destination": "/venues.html" },
+    { "source": "/portfolio", "destination": "/portfolio.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
+}
