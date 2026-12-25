@@ -20,10 +20,10 @@
   <meta name="twitter:description" content="Plan Indian, Western, Thai traditional, or legally recognised same-sex wedding ceremonies in Phuket with Opulent Weddings by J&amp;A.">
   <meta name="twitter:image" content="https://www.opulentweddings.com/images/ceremonies/wix-indian.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=6">
+  <link rel="preload" href="fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/ceremonies/indian-ceremony-720.jpg" imagesrcset="images/ceremonies/indian-ceremony-720.jpg 720w, images/ceremonies/indian-ceremony.jpg 1080w" imagesizes="(max-width: 960px) calc(100vw - 3rem), 50vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css?v=8">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,7 +63,7 @@
   <header class="site-header" data-header>
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="images/logo.png" alt="Opulent Weddings by J&amp;A">
+        <img src="images/logo-header.png" alt="Opulent Weddings by J&amp;A" width="177" height="180">
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" data-nav>
@@ -92,7 +92,7 @@
       <div class="wrap">
         <div class="ceremony-split">
           <div class="ceremony-split-media">
-            <img src="images/ceremonies/wix-indian.png" alt="Traditional Indian wedding ceremony with bride and groom exchanging garlands.">
+            <img src="images/ceremonies/indian-ceremony.jpg" srcset="images/ceremonies/indian-ceremony-720.jpg 720w, images/ceremonies/indian-ceremony.jpg 1080w" sizes="(max-width: 960px) calc(100vw - 3rem), 50vw" width="1080" height="1920" alt="Traditional Indian wedding ceremony with bride and groom exchanging garlands." fetchpriority="high" decoding="sync">
           </div>
           <div class="ceremony-split-content">
             <p class="kicker">01 · Indian</p>
@@ -121,7 +121,7 @@
             </div>
 
             <div class="ceremony-video">
-              <video autoplay muted loop playsinline controls preload="metadata" poster="videos/ceremonies/indian-poster.jpg" aria-label="Indian wedding ceremony film">
+              <video muted loop playsinline controls preload="none" data-poster="videos/ceremonies/indian-poster-1280.jpg" width="1280" height="720" aria-label="Indian wedding ceremony film">
                 <source src="videos/ceremonies/indian.mp4" type="video/mp4">
               </video>
             </div>
@@ -134,7 +134,7 @@
       <div class="wrap">
         <div class="ceremony-split">
           <div class="ceremony-split-media">
-            <img src="images/ceremonies/wix-western-2.png" alt="Luxury beachfront wedding venue in Phuket with ocean view.">
+            <img src="images/ceremonies/western-ceremony.jpg" srcset="images/ceremonies/western-ceremony-720.jpg 720w, images/ceremonies/western-ceremony.jpg 1080w" sizes="(max-width: 960px) calc(100vw - 3rem), 50vw" width="1080" height="1920" alt="Luxury beachfront wedding venue in Phuket with ocean view." loading="lazy" decoding="async">
           </div>
           <div class="ceremony-split-content">
             <p class="kicker">02 · Western</p>
@@ -162,7 +162,7 @@
             </div>
 
             <div class="ceremony-video">
-              <video autoplay muted loop playsinline controls preload="metadata" poster="videos/ceremonies/western-poster.jpg" aria-label="Western wedding ceremony film">
+              <video muted loop playsinline controls preload="none" data-poster="videos/ceremonies/western-poster-1280.jpg" width="1280" height="720" aria-label="Western wedding ceremony film">
                 <source src="videos/ceremonies/western.mp4" type="video/mp4">
               </video>
             </div>
@@ -175,7 +175,7 @@
       <div class="wrap">
         <div class="ceremony-split">
           <div class="ceremony-split-media">
-            <img src="images/ceremonies/wix-thai-1.png" alt="Intimate Thai wedding ceremony with tropical decor.">
+            <img src="images/ceremonies/thai-ceremony.jpg" srcset="images/ceremonies/thai-ceremony-720.jpg 720w, images/ceremonies/thai-ceremony.jpg 1080w" sizes="(max-width: 960px) calc(100vw - 3rem), 50vw" width="1080" height="1920" alt="Intimate Thai wedding ceremony with tropical decor." loading="lazy" decoding="async">
           </div>
           <div class="ceremony-split-content">
             <p class="kicker">03 · Thai Traditional</p>
@@ -203,7 +203,7 @@
             </div>
 
             <div class="ceremony-video">
-              <video autoplay muted loop playsinline controls preload="metadata" poster="videos/ceremonies/thai-poster.jpg" aria-label="Thai traditional wedding ceremony film">
+              <video muted loop playsinline controls preload="none" data-poster="videos/ceremonies/thai-poster-1280.jpg" width="1280" height="720" aria-label="Thai traditional wedding ceremony film">
                 <source src="videos/ceremonies/thai.mp4" type="video/mp4">
               </video>
             </div>
@@ -216,7 +216,7 @@
       <div class="wrap">
         <div class="ceremony-split">
           <div class="ceremony-split-media">
-            <img src="images/ceremonies/wix-same-sex.png" alt="Romantic moment between two grooms at their destination wedding in Phuket">
+            <img src="images/ceremonies/same-sex-ceremony.jpg" srcset="images/ceremonies/same-sex-ceremony-720.jpg 720w, images/ceremonies/same-sex-ceremony.jpg 1080w" sizes="(max-width: 960px) calc(100vw - 3rem), 50vw" width="1080" height="1920" alt="Romantic moment between two grooms at their destination wedding in Phuket" loading="lazy" decoding="async">
           </div>
           <div class="ceremony-split-content">
             <p class="kicker">04 · Same-Sex Marriage</p>
@@ -251,7 +251,7 @@
             </div>
 
             <div class="ceremony-video">
-              <video autoplay muted loop playsinline controls preload="metadata" poster="videos/ceremonies/same-sex-poster.jpg" aria-label="Same-sex wedding ceremony film">
+              <video muted loop playsinline controls preload="none" data-poster="videos/ceremonies/same-sex-poster-1280.jpg" width="1280" height="720" aria-label="Same-sex wedding ceremony film">
                 <source src="videos/ceremonies/same-sex.mp4" type="video/mp4">
               </video>
             </div>

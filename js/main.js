@@ -139,4 +139,27 @@
 
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  var deferredPosters = document.querySelectorAll("video[data-poster]");
+  function attachPoster(video) {
+    if (!video.getAttribute("poster") && video.dataset.poster) {
+      video.setAttribute("poster", video.dataset.poster);
+    }
+  }
+  if (deferredPosters.length) {
+    if ("IntersectionObserver" in window) {
+      var posterObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          attachPoster(entry.target);
+          posterObserver.unobserve(entry.target);
+        });
+      }, { rootMargin: "400px 0px" });
+      deferredPosters.forEach(function (video) {
+        posterObserver.observe(video);
+      });
+    } else {
+      deferredPosters.forEach(attachPoster);
+    }
+  }
 })();

@@ -3,6 +3,9 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "",
+  "redirects": [
+    { "source": "/phuketvenues", "destination": "/venues", "statusCode": 301 }
+  ],
   "rewrites": [
     { "source": "/about", "destination": "/about.html" },
     { "source": "/packages", "destination": "/packages.html" },
